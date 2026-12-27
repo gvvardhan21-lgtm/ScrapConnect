@@ -1,0 +1,67 @@
+{
+  "generated_at_utc": "2026-12-26T21:23:28.764384+00:00",
+  "source_dataset": "Mendeley Data 77383kmdnw version 1",
+  "dataset_root": "C:\\Users\\HP\\OneDrive\\Desktop\\New folder\\ScrapConnect\\ai-service\\datasets\\raw\\e-waste\\extracted\\Custom Bangladeshi E-Waste Image Dataset for Objec",
+  "processed_root": "C:\\Users\\HP\\OneDrive\\Desktop\\New folder\\ScrapConnect\\ai-service\\datasets\\processed",
+  "source_images_scanned": 2157,
+  "processed_images": 1580,
+  "excluded_images": 577,
+  "ambiguous_images": 0,
+  "empty_label_images_excluded": 4,
+  "processed_class_counts": {
+    "Cardboard": 0,
+    "Glass": 127,
+    "Metal": 293,
+    "Paper": 200,
+    "Plastic": 398,
+    "Electronic waste": 562
+  },
+  "source_class_annotation_counts": {
+    "Battery_Waste": 154,
+    "Glass_Waste": 127,
+    "Keyboard": 126,
+    "Light_Bulb": 43,
+    "Medical_Waste": 282,
+    "Metal_Waste": 293,
+    "Mobile": 151,
+    "Mouse": 80,
+    "Organic_Waste": 100,
+    "PCB": 205,
+    "Paper_Waste": 200,
+    "Plastic_Waste": 398
+  },
+  "source_class_image_counts": {
+    "Battery_Waste": 148,
+    "Glass_Waste": 127,
+    "Keyboard": 126,
+    "Light_Bulb": 43,
+    "Medical_Waste": 282,
+    "Metal_Waste": 293,
+    "Mobile": 151,
+    "Mouse": 80,
+    "Organic_Waste": 100,
+    "PCB": 205,
+    "Paper_Waste": 200,
+    "Plastic_Waste": 398
+  },
+  "source_splits_preserved_in_manifest": [
+    "test",
+    "train",
+    "valid"
+  ],
+  "no_resizing_cropping_normalization_or_augmentation": true,
+  "model_trained": false,
+  "validation": {
+    "every_copy_exists": true,
+    "copy_sha256_matches_source": true,
+    "original_images_unchanged": true,
+    "no_unmanifested_output_images": true,
+    "every_manifest_path_exists": true,
+    "every_copy_has_one_selected_category": true,
+    "no_excluded_class_copied": true,
+    "no_empty_label_image_copied": true,
+    "no_image_copied_more_than_once": true,
+    "processed_category_counts_match_manifest": true,
+    "discrepancies": []
+  }
+}

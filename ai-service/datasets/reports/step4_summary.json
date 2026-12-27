@@ -1,0 +1,58 @@
+{
+  "generated_at_utc": "2026-12-26T21:54:08.884258+00:00",
+  "source_manifest": "C:\\Users\\HP\\OneDrive\\Desktop\\New folder\\ScrapConnect\\ai-service\\datasets\\reports\\processed_dataset_manifest.csv",
+  "source_dataset": "Mendeley Data 77383kmdnw version 1",
+  "pillow_version": "13.0.0",
+  "output_root": "C:\\Users\\HP\\OneDrive\\Desktop\\New folder\\ScrapConnect\\ai-service\\datasets\\model-ready",
+  "original_copies_by_split": {
+    "test": 244,
+    "validation": 250,
+    "train": 1086
+  },
+  "original_copies": 1580,
+  "training_augmentation_factor": 2,
+  "training_augmentations": 2172,
+  "validation_augmentations": 0,
+  "test_augmentations": 0,
+  "processed_category_counts": {
+    "electronic-waste": 562,
+    "glass": 127,
+    "metal": 293,
+    "paper": 200,
+    "plastic": 398
+  },
+  "train_augmentation_counts_by_category": {
+    "electronic-waste": 762,
+    "plastic": 558,
+    "metal": 384,
+    "glass": 186,
+    "paper": 282
+  },
+  "augmentation_operation_counts": {
+    "horizontal_flip": 982,
+    "rotation": 996,
+    "brightness": 981,
+    "contrast": 994
+  },
+  "model_ready_file_count": 3752,
+  "original_source_hash_mismatches": [],
+  "original_copy_hash_mismatches": [],
+  "split_hash_leakage": [],
+  "checks": {
+    "all_copies_and_augmentations_exist": true,
+    "no_unmanifested_output_images": true,
+    "original_copies_match_manifest_sha256": true,
+    "processed_sources_unchanged": true,
+    "split_directory_matches_manifest": true,
+    "original_split_membership_preserved": true,
+    "no_identical_source_images_cross_splits": true,
+    "exactly_two_augments_per_training_original": true,
+    "no_validation_or_test_augmentation": true,
+    "no_source_image_copied_more_than_once": true,
+    "no_duplicate_model_ready_paths": true,
+    "model_ready_file_count_matches_plan": true
+  },
+  "discrepancies": [],
+  "no_resize_crop_or_normalization": true,
+  "no_model_training": true
+}

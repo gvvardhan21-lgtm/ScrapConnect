@@ -1,0 +1,11 @@
+import Joi from 'joi'
+import { SCRAP_CATEGORIES } from '../constants/scrapCategories.js'
+const categories=SCRAP_CATEGORIES
+const locality=Joi.object({city:Joi.string().trim().min(2).max(100).required(),locality:Joi.string().trim().min(2).max(100).required(),minimumPerKg:Joi.number().min(0).required(),maximumPerKg:Joi.number().min(0).required()}).custom((v,h)=>v.minimumPerKg<=v.maximumPerKg?v:h.error('any.invalid'))
+export const priceSchema=Joi.object({category:Joi.string().valid(...categories).required(),minimumPerKg:Joi.number().min(0).required(),maximumPerKg:Joi.number().min(0).required(),qualityMultipliers:Joi.object().pattern(/^[a-zA-Z][a-zA-Z0-9_-]{0,30}$/,Joi.number().min(0)).default({}),localityRates:Joi.array().items(locality).default([]),active:Joi.boolean().default(true),effectiveFrom:Joi.date().default(Date.now)}).custom((v,h)=>v.minimumPerKg<=v.maximumPerKg?v:h.error('any.invalid')).unknown(false)
+export const priceUpdateSchema=priceSchema.fork(['category','minimumPerKg','maximumPerKg'],s=>s.optional()).min(1)
+export const estimateSchema=Joi.object({category:Joi.string().valid(...categories).required(),weightKg:Joi.number().positive().max(100000).required(),quality:Joi.string().trim().max(31).default('standard'),city:Joi.string().trim().min(2).max(100),locality:Joi.string().trim().min(2).max(100)}).unknown(false)
+export const recommendSchema=estimateSchema.fork(['weightKg'],s=>s.optional()).keys({latitude:Joi.number().min(-90).max(90),longitude:Joi.number().min(-180).max(180),limit:Joi.number().integer().min(1).max(50).default(10)}).unknown(false)
+export const rewardRuleSchema=Joi.object({name:Joi.string().trim().min(2).max(100).required(),pointsPerKg:Joi.number().min(0).required(),active:Joi.boolean().default(true),effectiveFrom:Joi.date().default(Date.now)}).unknown(false)
+export const rewardRuleUpdateSchema=rewardRuleSchema.fork(['name','pointsPerKg'],s=>s.optional()).min(1)
+export const dealerProfileSchema=Joi.object({acceptedCategories:Joi.array().items(Joi.string().valid(...categories)).unique().required(),available:Joi.boolean().required(),city:Joi.string().trim().min(2).max(100).allow(''),locality:Joi.string().trim().min(2).max(100).allow(''),coordinates:Joi.object({longitude:Joi.number().min(-180).max(180).required(),latitude:Joi.number().min(-90).max(90).required()}).allow(null)}).unknown(false)

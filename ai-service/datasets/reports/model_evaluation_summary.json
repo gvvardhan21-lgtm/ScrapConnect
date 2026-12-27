@@ -1,0 +1,87 @@
+{
+  "sample_count": 244,
+  "accuracy": 0.9590163934426229,
+  "macro_precision": 0.9562184052506634,
+  "macro_recall": 0.9625022854426446,
+  "macro_f1": 0.9590820345569279,
+  "test_loss": 0.1681111124501617,
+  "classes": [
+    "electronic-waste",
+    "glass",
+    "metal",
+    "paper",
+    "plastic"
+  ],
+  "per_class": {
+    "electronic-waste": {
+      "precision": 0.978494623655914,
+      "recall": 0.9891304347826086,
+      "f1": 0.9837837837837837,
+      "support": 92
+    },
+    "glass": {
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1": 0.975609756097561,
+      "support": 20
+    },
+    "metal": {
+      "precision": 0.9047619047619048,
+      "recall": 0.926829268292683,
+      "f1": 0.9156626506024096,
+      "support": 41
+    },
+    "paper": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 33
+    },
+    "plastic": {
+      "precision": 0.9454545454545454,
+      "recall": 0.896551724137931,
+      "f1": 0.920353982300885,
+      "support": 58
+    }
+  },
+  "confusion_matrix": [
+    [
+      91,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      20,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      38,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      33,
+      0
+    ],
+    [
+      2,
+      1,
+      3,
+      0,
+      52
+    ]
+  ],
+  "checkpoint_best_epoch": 8,
+  "checkpoint_validation_macro_f1": 0.9436537623405457,
+  "test_used_for_checkpoint_selection": false
+}

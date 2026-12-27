@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --color-emerald-ink: #073B32; --color-deep-forest: #183D35; --color-champagne: #DCC49A; --color-warm-ivory: #F7F5EF; --color-soft-cream: #F0EBDD; --color-primary-text: #26332C; --color-secondary-text: #737D76; --color-border: #E5E3D9; font-family: 'DM Sans', ui-sans-serif, system-ui, sans-serif; color: var(--color-primary-text); background: var(--color-warm-ivory); font-synthesis: none; text-rendering: optimizeLegibility; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+h1, h2, h3, .font-display { font-family: 'Manrope', 'DM Sans', ui-sans-serif, system-ui, sans-serif; }
+::selection { color: var(--color-emerald-ink); background: var(--color-champagne); }
+
+@layer components {
+  .button-primary { @apply inline-flex items-center justify-center gap-2 rounded-xl bg-forest px-5 py-3 text-sm font-semibold text-white shadow-sm transition duration-200 hover:-translate-y-0.5 hover:bg-deep-forest hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-forest focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-55; }
+  .button-secondary { @apply inline-flex items-center justify-center gap-2 rounded-xl border border-border bg-white px-5 py-3 text-sm font-semibold text-forest transition duration-200 hover:-translate-y-0.5 hover:border-forest/30 hover:bg-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-forest focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-55; }
+  .eyebrow { @apply text-xs font-bold uppercase tracking-[0.17em] text-deep-forest; }
+}
+
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+.animate-float { animation: float 7s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }

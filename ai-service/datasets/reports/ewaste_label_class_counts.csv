@@ -1,0 +1,13 @@
+source_label,scrapconnect_mapping,annotation_count,images_with_class
+Battery_Waste,excluded,154,148
+Glass_Waste,not_mapped_from_this_source,127,127
+Keyboard,Electronic waste,126,126
+Light_Bulb,excluded,43,43
+Medical_Waste,excluded,282,282
+Metal_Waste,not_mapped_from_this_source,293,293
+Mobile,Electronic waste,151,151
+Mouse,Electronic waste,80,80
+Organic_Waste,excluded,100,100
+PCB,Electronic waste,205,205
+Paper_Waste,not_mapped_from_this_source,200,200
+Plastic_Waste,not_mapped_from_this_source,398,398

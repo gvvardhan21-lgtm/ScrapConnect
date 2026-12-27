@@ -1,0 +1,4 @@
+import mongoose from 'mongoose'
+const transactionSchema = new mongoose.Schema({ pickup: { type: mongoose.Schema.Types.ObjectId, ref: 'Pickup', required: true, unique: true }, listing: { type: mongoose.Schema.Types.ObjectId, ref: 'Scrap', required: true }, quotation: { type: mongoose.Schema.Types.ObjectId, ref: 'Quotation', required: true }, customer: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true }, dealer: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true }, actualWeightKg: { type: Number, required: true }, pricePerKg: { type: Number, required: true }, amount: { type: Number, required: true }, status: { type: String, enum: ['recorded'], default: 'recorded' } }, { timestamps: true })
+transactionSchema.index({ status: 1, createdAt: 1 })
+export default mongoose.model('Transaction', transactionSchema)

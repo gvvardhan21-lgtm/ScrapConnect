@@ -1,0 +1,136 @@
+{
+  "dataset_root": "C:\\Users\\HP\\OneDrive\\Desktop\\New folder\\ScrapConnect\\ai-service\\datasets\\raw\\e-waste\\extracted\\Custom Bangladeshi E-Waste Image Dataset for Objec",
+  "data_yaml": "C:\\Users\\HP\\OneDrive\\Desktop\\New folder\\ScrapConnect\\ai-service\\datasets\\raw\\e-waste\\extracted\\Custom Bangladeshi E-Waste Image Dataset for Objec\\data.yaml",
+  "original_classes": [
+    {
+      "class_id": 0,
+      "original_class_name": "Battery_Waste",
+      "scrapconnect_category": "EXCLUDED",
+      "annotation_count": 154,
+      "images_with_class": 148
+    },
+    {
+      "class_id": 1,
+      "original_class_name": "Glass_Waste",
+      "scrapconnect_category": "Glass",
+      "annotation_count": 127,
+      "images_with_class": 127
+    },
+    {
+      "class_id": 2,
+      "original_class_name": "Keyboard",
+      "scrapconnect_category": "Electronic waste",
+      "annotation_count": 126,
+      "images_with_class": 126
+    },
+    {
+      "class_id": 3,
+      "original_class_name": "Light_Bulb",
+      "scrapconnect_category": "EXCLUDED",
+      "annotation_count": 43,
+      "images_with_class": 43
+    },
+    {
+      "class_id": 4,
+      "original_class_name": "Medical_Waste",
+      "scrapconnect_category": "EXCLUDED",
+      "annotation_count": 282,
+      "images_with_class": 282
+    },
+    {
+      "class_id": 5,
+      "original_class_name": "Metal_Waste",
+      "scrapconnect_category": "Metal",
+      "annotation_count": 293,
+      "images_with_class": 293
+    },
+    {
+      "class_id": 6,
+      "original_class_name": "Mobile",
+      "scrapconnect_category": "Electronic waste",
+      "annotation_count": 151,
+      "images_with_class": 151
+    },
+    {
+      "class_id": 7,
+      "original_class_name": "Mouse",
+      "scrapconnect_category": "Electronic waste",
+      "annotation_count": 80,
+      "images_with_class": 80
+    },
+    {
+      "class_id": 8,
+      "original_class_name": "Organic_Waste",
+      "scrapconnect_category": "EXCLUDED",
+      "annotation_count": 100,
+      "images_with_class": 100
+    },
+    {
+      "class_id": 9,
+      "original_class_name": "PCB",
+      "scrapconnect_category": "Electronic waste",
+      "annotation_count": 205,
+      "images_with_class": 205
+    },
+    {
+      "class_id": 10,
+      "original_class_name": "Paper_Waste",
+      "scrapconnect_category": "Paper",
+      "annotation_count": 200,
+      "images_with_class": 200
+    },
+    {
+      "class_id": 11,
+      "original_class_name": "Plastic_Waste",
+      "scrapconnect_category": "Plastic",
+      "annotation_count": 398,
+      "images_with_class": 398
+    }
+  ],
+  "image_count": 2157,
+  "annotation_file_count": 2157,
+  "matched_annotation_file_count": 2157,
+  "annotation_geometry_counts": {
+    "polygon": 1407,
+    "box": 752
+  },
+  "total_annotation_instances": 2159,
+  "images_with_no_annotations_count": 4,
+  "images_with_no_annotations": [
+    "test/images/IMG_20250822_230556_jpg.rf.9c0a49df4ce0c6af2acfe7f392967e60.jpg",
+    "train/images/IMG_20250803_220115_jpg.rf.752b80e3ca8c19ac5627b0efa0bacaf9.jpg",
+    "train/images/IMG_20250803_220115_jpg.rf.986aaba8691d3660da734c3014d6edd7.jpg",
+    "train/images/IMG_20250803_220115_jpg.rf.cae25ab9e43a81a805b7febda26c6eff.jpg"
+  ],
+  "empty_annotation_file_count": 4,
+  "empty_annotation_files": [
+    {
+      "image": "test/images/IMG_20250822_230556_jpg.rf.9c0a49df4ce0c6af2acfe7f392967e60.jpg",
+      "label": "test/labels/IMG_20250822_230556_jpg.rf.9c0a49df4ce0c6af2acfe7f392967e60.txt"
+    },
+    {
+      "image": "train/images/IMG_20250803_220115_jpg.rf.752b80e3ca8c19ac5627b0efa0bacaf9.jpg",
+      "label": "train/labels/IMG_20250803_220115_jpg.rf.752b80e3ca8c19ac5627b0efa0bacaf9.txt"
+    },
+    {
+      "image": "train/images/IMG_20250803_220115_jpg.rf.986aaba8691d3660da734c3014d6edd7.jpg",
+      "label": "train/labels/IMG_20250803_220115_jpg.rf.986aaba8691d3660da734c3014d6edd7.txt"
+    },
+    {
+      "image": "train/images/IMG_20250803_220115_jpg.rf.cae25ab9e43a81a805b7febda26c6eff.jpg",
+      "label": "train/labels/IMG_20250803_220115_jpg.rf.cae25ab9e43a81a805b7febda26c6eff.txt"
+    }
+  ],
+  "missing_annotation_file_count": 0,
+  "missing_annotation_files": [],
+  "orphan_annotation_file_count": 0,
+  "orphan_annotation_files": [],
+  "images_with_one_distinct_class_count": 2153,
+  "images_with_multiple_distinct_classes_count": 0,
+  "multi_class_image_annotation_rows": [],
+  "invalid_annotation_line_count": 0,
+  "invalid_annotation_lines": [],
+  "out_of_bounds_issue_count": 0,
+  "out_of_bounds_annotations": [],
+  "classification_note": "Mixed-class images require an explicit image-level policy before constructing single-label data. No image-level relabeling or preprocessing was performed."
+}
